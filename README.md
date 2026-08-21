@@ -1,0 +1,1 @@
+This project is dedicated to Spider-Man and explores the character’s history, origins, and cultural impact across comics, films, animation, and video games. It combines storytelling, informative content, and visual design to strengthen skills in information organization and editorial presentation.
